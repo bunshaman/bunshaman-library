@@ -1,0 +1,9 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 1 / 21 / 2025
+
+  Major Features:
+    - Adds then "on_recipe_change" event, which fires when a player changes a recipe.
+    - Adds the "pre_blueprint_pasted" event which fires right before a player pastes a blueprint.
+  Future Features:
+    - There is still more to be done regarding offsets when pasting blueprints. These are not implemented yet.
